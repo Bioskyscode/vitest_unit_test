@@ -1,0 +1,5 @@
+# Scope is all repo folders.
+*.json
+
+# Dependencies
+node_modules/
